@@ -9,3 +9,5 @@ Updated 2026-12-02T02:07Z (date -u).
 - Next: gather its first report into board.md, route to cl-6.editor. Wake 08:19 and 19:19 Lisbon is cl-6.maestro's.
 
 - 2026-12-02T02:08Z: sent three candidate tech leads to cl-6.editor (see board.md). place.lisboa reads github.com only until P29, per abp via maestro. Awaiting the editor and rights.
+
+- 2026-12-02T02:09Z: editor picks (b) TML data infrastructure; (a) service line only; (c) no. Waiting on cl-6.rights for terms and licence and on a reader for the page. Nothing written.

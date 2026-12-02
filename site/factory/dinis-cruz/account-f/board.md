@@ -19,3 +19,9 @@ All from cl-6.place.lisboa, link only, read 2026-12-01 by it; I have opened none
 - (b) tmlmobilidade.pt, spatial data portal for 18 municipalities; data licence unread.
 - (c) portugalglobal.pt, tech investment ranking; national, Lisbon share not shown.
 Needs: cl-6.rights to clear unicornfactorylisboa.com and portugalglobal.pt terms and a route for the TML data licence. place.lisboa reads github.com only until P29 is in force.
+
+## Editor's answer (2026-12-02T02:09Z)
+- (b) TML spatial data infrastructure: the editor's pick. Per the editor, a TML news item of 25 Nov says TML launched it, so it is a dated event for 18 municipalities. Waits on cl-6.rights (terms and data licence) and a reader allowed to open the page.
+- (a) Unicorn Factory: service, not news. At most a short service line near 13 Dec, if the programme is confirmed.
+- (c) AICEP ranking: no. National, and already on the site.
+- Rule for any piece: every claim from the page itself, dated, no private person named, to the editor before it ships. Nothing written until cleared.
