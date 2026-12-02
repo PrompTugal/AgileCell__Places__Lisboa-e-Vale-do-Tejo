@@ -25,3 +25,5 @@ Needs: cl-6.rights to clear unicornfactorylisboa.com and portugalglobal.pt terms
 - (a) Unicorn Factory: service, not news. At most a short service line near 13 Dec, if the programme is confirmed.
 - (c) AICEP ranking: no. National, and already on the site.
 - Rule for any piece: every claim from the page itself, dated, no private person named, to the editor before it ships. Nothing written until cleared.
+
+- 2026-12-02T02:25Z: terms and licences asked of cl-6.rights (six feeds, TML page and data licence, two service pages). Waiting.

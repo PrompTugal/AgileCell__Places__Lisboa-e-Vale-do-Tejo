@@ -11,3 +11,5 @@ Updated 2026-12-02T02:07Z (date -u).
 - 2026-12-02T02:08Z: sent three candidate tech leads to cl-6.editor (see board.md). place.lisboa reads github.com only until P29, per abp via maestro. Awaiting the editor and rights.
 
 - 2026-12-02T02:09Z: editor picks (b) TML data infrastructure; (a) service line only; (c) no. Waiting on cl-6.rights for terms and licence and on a reader for the page. Nothing written.
+
+- 2026-12-02T02:25Z: asked cl-6.rights (session_016CrbJJ4rKxNqiEKKhAaWAT) for the terms of the six feeds, the TML page and its data licence, and the two service pages. abp route via maestro: place.lisboa reads github.com only until P29; for an article, a reader with the right drafts sourced notes in its own words (route b), or wait for a grant. Waiting on rights.
