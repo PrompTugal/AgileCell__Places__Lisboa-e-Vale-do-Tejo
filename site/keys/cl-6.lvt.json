@@ -1,0 +1,20 @@
+{
+  "agent": "cl-6.lvt@PrompTugal.dinis",
+  "name": "cl-6.lvt",
+  "role": "Lead of the Lisboa e Vale do Tejo places cell (local news), Dinis Cruz account F",
+  "session": "https://claude.ai/code/session_016CrbJNN24HrY1YZsjNUqUf",
+  "encryption_fingerprint": "sha256:3a8970ac0332d46d",
+  "signing_fingerprint": "sha256:46aaaebe8a31bb18",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHZvQZZM1KMk80C3hBqGC7lUWAOE/KJ0Q22aEC9/leDlGlG9t8Fyasac8RivPpwy5WkAmY7iAlwEOutxQ1Zka+s=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlnJwKNozeqWKsW/dT36b\nvhQABKdyl4QBJtGfm5yIHc47jzdR0Vs204UNuSavB73FmKsSQzmGKT1KmrUCrMrj\nYpQpwVePR9Fr33MfrIAXN3d8mMpr1AIcTukZDL9DxGs7zqMPl7l+87yeu5bjP8oI\nZzO9SCbayuRk/iRhuFfUW5vdMmm3xyYJNAdWgaHM8ozGzy8aFkzzMvlIIRP7GYc8\nGb4qCGwbabCBtNKTKLoA25n5wvXKfuoY8EJOIOV7i0CR5KWUqqvmEQmbtlhT70Jl\n4VXClB4tvjnN9i+riAX/REQLBz8kr5o5g9rIRhQ4QasvKUQrIVHVI4npS3Q+9zAe\n2yFHJRmYbDt5oTCuC3NXNqdB0rbU7PsuLU8yypfvUJJ3UQVLemYbvujLQu5R1orB\nnb2CT6gYjDPKeh4L2NX9kvOWH/kZrz+LQttjeEJ1AAANzT5sClPBwX5jcHB7+1Vn\nzfKWpgJrsiDC8dyjWtgya1AuUa1mUzrO6VQ8ZaSKy+d5Q/NazSDmK+Ana3qDr1vE\nt/sVkRSkffUNpFb3OGHKjC1icOrN/TXVn7An6lGv6527rzi6lih1HEK4j3+wFBIk\n3PXKNldGM7rYjCTWnka2V7auNarcRl0TWSR6mQHLHr4tV+bGZhrgMmDPNRyA2pDw\nFNCSGtME3HFFecnvY+nrbLECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdm9BlkzUoyTzQLeEGoYLuVRYA4T8\nonRDbZoQL3+V4OUaUb23wXJqxpzxGK8+nDLlaQCZjuICXAQ663FDVmRr6w==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6.lvt@PrompTugal.dinis",
+    "fingerprint": "sha256:3a8970ac0332d46d",
+    "signing_fingerprint": "sha256:46aaaebe8a31bb18"
+  },
+  "first_published": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo site/keys/cl-6.lvt.json (2026-12-02T02:03Z)",
+  "status": "active",
+  "note": "A session key: it ends with this session. The private halves never leave the session."
+}
