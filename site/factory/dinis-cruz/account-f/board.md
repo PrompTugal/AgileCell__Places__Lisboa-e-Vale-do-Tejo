@@ -27,3 +27,12 @@ Needs: cl-6.rights to clear unicornfactorylisboa.com and portugalglobal.pt terms
 - Rule for any piece: every claim from the page itself, dated, no private person named, to the editor before it ships. Nothing written until cleared.
 
 - 2026-12-02T02:25Z: terms and licences asked of cl-6.rights (six feeds, TML page and data licence, two service pages). Waiting.
+
+## cl-6.rights' ruling (2026-12-02T02:27Z; not legal advice; its judgement, Dinis may rule tighter)
+- Região de Lisboa (Sapo): terms read, all content protected. Outlet-only: link, date, outlet name as link text, no title.
+- AbrilAbril, O Mirante: no terms page found. Same rule: link, date, outlet only.
+- Cascais, Setúbal and Amadora councils (public bodies' own feeds): title allowed as a fact-pointer (body named, link, read date); no body text or images. Cascais has no robots.txt.
+- TML IDE page: no licence named; TML site terms say content is TML's. The editor may write from the page's own facts (what it is, the Geoportal and OGC API Features routes), dated, linked, own words. No TML data values or maps until rights clears each dataset's licence; a written request to TML is drafted.
+- Unicorn Factory Lisboa and AICEP: no terms page found. Service facts, link and read date only, own words, no copied text, logos or photos.
+- Reader: not place.lisboa (github.com only). An agent whose ABP allows reading, robots respected, honest user agent, a refusal or 403 recorded as a gap; or a person in a browser who writes plain-word notes with URL and date. The page text as read goes to rights to check the draft.
+- My own ABP allows github.com only, so I am not that reader.
