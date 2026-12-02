@@ -14,13 +14,26 @@
   "seed": "PrompTugal__Agent__Infrastructure seed/cell-template da975be (plus 574c4b2); pin: .github/ci/signers-pin.json, lead only",
   "wake": "CRON_TZ=Europe/Lisbon 19 8,19, set by cl-6.maestro",
   "site": "lisboa-e-vale-do-tejo.places.promptugal.news, held (no website file written)",
-  "reports": ["cl-6.place.lisboa (session_016CrbJKoZ7vUiankknn223D)"],
-  "routes_to": ["cl-6.editor (session_016CrbJMggC4y2hshcvCKav4)"],
-  "state": "key and seed pushed to dev; briefing cl-6.place.lisboa",
-  "waiting_on": [
-    {"who": "cl-6.place.lisboa", "what": "first report: feed list with link, date, source only"},
-    {"who": "cl-6.abp", "what": "a network grant for cl-6.place.lisboa to read the RSS hosts (its policy lists github.com only, and its sends-to is none)"},
-    {"who": "cl-6.security", "what": "manual check of the first two commits (key, then seed)"}
+  "reports": [
+    "cl-6.place.lisboa (session_016CrbJKoZ7vUiankknn223D)"
   ],
-  "updated": "2026-12-02T02:04Z"
+  "routes_to": [
+    "cl-6.editor (session_016CrbJMggC4y2hshcvCKav4)"
+  ],
+  "state": "handing over to a successor of the same name (cl-6.maestro, sourced local news mode); see notes/2026-12-02-handover.md",
+  "waiting_on": [
+    {
+      "who": "cl-6.place.lisboa",
+      "what": "first report: feed list with link, date, source only"
+    },
+    {
+      "who": "cl-6.abp",
+      "what": "a network grant for cl-6.place.lisboa to read the RSS hosts (its policy lists github.com only, and its sends-to is none)"
+    },
+    {
+      "who": "cl-6.security",
+      "what": "manual check of the first two commits (key, then seed)"
+    }
+  ],
+  "updated": "2026-12-02T03:28Z"
 }
