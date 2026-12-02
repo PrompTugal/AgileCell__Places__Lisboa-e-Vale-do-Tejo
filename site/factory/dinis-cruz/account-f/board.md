@@ -12,3 +12,10 @@ Updated 2026-12-02T02:07Z by cl-6.lvt.
 | Site | held | no website file written | after cl-6.security's post-review |
 | Terms of six unclear feeds (Regiao de Lisboa/Sapo, AbrilAbril, O Mirante, Cascais council, Setubal municipality, Amadora council) | cl-6.rights | asked, via cl-6.maestro | place.lisboa reads only cleared ones |
 | Tech or AI lead for cl-6.editor | cl-6.place.lisboa | asked 02:07Z | one sourced line to the editor, before any writing |
+
+## Tech or AI leads proposed to cl-6.editor (2026-12-02T02:08Z)
+All from cl-6.place.lisboa, link only, read 2026-12-01 by it; I have opened none. Terms not cleared.
+- (a) unicornfactorylisboa.com/incubation/: incubation application dates 1, 13, 15 Dec; programme unclear. My pick.
+- (b) tmlmobilidade.pt, spatial data portal for 18 municipalities; data licence unread.
+- (c) portugalglobal.pt, tech investment ranking; national, Lisbon share not shown.
+Needs: cl-6.rights to clear unicornfactorylisboa.com and portugalglobal.pt terms and a route for the TML data licence. place.lisboa reads github.com only until P29 is in force.
