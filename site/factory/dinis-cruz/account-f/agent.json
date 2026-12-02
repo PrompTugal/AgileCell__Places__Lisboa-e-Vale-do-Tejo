@@ -1,0 +1,26 @@
+{
+  "name": "cl-6.lvt@PrompTugal.dinis",
+  "owner": "dinis-cruz",
+  "account": "account-f",
+  "account_id": "cl-6",
+  "role": "Lead of the Lisboa e Vale do Tejo places cell: local news for the region. Briefs cl-6.place.lisboa, gathers what it finds into a regional view, routes stories to cl-6.editor. Public sources only.",
+  "session": "https://claude.ai/code/session_016CrbJNN24HrY1YZsjNUqUf",
+  "started_by": "cl-6.maestro@dinis, at Dinis's word, 2026-12-02T01:59:45Z (start record 2026-12-02__region-leads-algarve-lvt-start)",
+  "home": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+  "key": "site/keys/cl-6.lvt.json",
+  "signing_fingerprint": "sha256:46aaaebe8a31bb18",
+  "encryption_fingerprint": "sha256:3a8970ac0332d46d",
+  "policy": "cl-6.abp v1.7.46, abp/cl-6.lvt.md",
+  "seed": "PrompTugal__Agent__Infrastructure seed/cell-template da975be (plus 574c4b2); pin: .github/ci/signers-pin.json, lead only",
+  "wake": "CRON_TZ=Europe/Lisbon 19 8,19, set by cl-6.maestro",
+  "site": "lisboa-e-vale-do-tejo.places.promptugal.news, held (no website file written)",
+  "reports": ["cl-6.place.lisboa (session_016CrbJKoZ7vUiankknn223D)"],
+  "routes_to": ["cl-6.editor (session_016CrbJMggC4y2hshcvCKav4)"],
+  "state": "key and seed pushed to dev; briefing cl-6.place.lisboa",
+  "waiting_on": [
+    {"who": "cl-6.place.lisboa", "what": "first report: feed list with link, date, source only"},
+    {"who": "cl-6.abp", "what": "a network grant for cl-6.place.lisboa to read the RSS hosts (its policy lists github.com only, and its sends-to is none)"},
+    {"who": "cl-6.security", "what": "manual check of the first two commits (key, then seed)"}
+  ],
+  "updated": "2026-12-02T02:04Z"
+}
